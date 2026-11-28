@@ -219,32 +219,32 @@ a{
     position: relative;
 }
 #p1{
-    background-image: url(pic/p1.png);
+    background-image: url(p1.png);
     background-size: cover;
     background-position: 80px -310px;
 }
 #p2{
-    background-image: url(pic/p2.png);
+    background-image: url(p2.png);
     background-size: cover;
     background-position: 80px -132px;
 }
 #p3{
-    background-image: url(pic/p3.png);
+    background-image: url(p3.png);
     background-size: 900px;
     background-position: 105px -48px;
 }
 #p4{
-    background-image: url(pic/p4.png);
+    background-image: url(p4.png);
     background-size: cover;
     background-position: 80px -35px;
 }
 #p5{
-    background-image: url(pic/p5.png);
+    background-image: url(p5.png);
     background-size: cover;
     background-position: 80px -70px;
 }
 #p6{
-    background-image: url(pic/p6.png);
+    background-image: url(p6.png);
     background-size: 930px;
     background-position: 80px -64px;
 }
